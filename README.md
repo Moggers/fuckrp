@@ -24,3 +24,5 @@ Submodule path 'dom5inspector': checked out 'b2b51d727ce2fd74969b3d6571c8fa2cb0c
 
 > ./generate.sh ./dom5inspector/ > fuckrp.dm
 ```
+
+After doing the above you should have a file called fuckrp.dm, you should know what to do with that.
