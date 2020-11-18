@@ -1,5 +1,5 @@
 #modname "Fuck RP"
-#version 55e6053675b18770ed2e7d9069ba8458667e11b2-b2b51d727ce2fd74969b3d6571c8fa2cb0cee538
+#version 9a7731a-b2b51d72
 
 #selectmonster 1
 #rpcost 0
