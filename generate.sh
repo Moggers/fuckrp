@@ -23,7 +23,7 @@ $(cut -d'	' -f83 $MSITEPATH | grep -oE '[0-9]+')"
 UNITIDS="$(echo "$UNITIDS" | sort -n | uniq)"
 
 echo "#modname \"Fuck RP\"
-#version $VERSION" > $FILENAME
+#version \"$VERSION\"" > $FILENAME
 while IFS= read -r line; do
 	if [ "${line}" ]; then
 		echo "
