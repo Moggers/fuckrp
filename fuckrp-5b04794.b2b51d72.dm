@@ -1,39 +1,11 @@
 #modname "Fuck RP"
-#version 9a7731a-b2b51d72
-
-#selectmonster 1
-#rpcost 0
-#end
-
-#selectmonster 1
-#rpcost 0
-#end
-
-#selectmonster 1
-#rpcost 0
-#end
+#version 5b04794-b2b51d72
 
 #selectmonster 1
 #rpcost 0
 #end
 
 #selectmonster 2
-#rpcost 0
-#end
-
-#selectmonster 2
-#rpcost 0
-#end
-
-#selectmonster 2
-#rpcost 0
-#end
-
-#selectmonster 3
-#rpcost 0
-#end
-
-#selectmonster 3
 #rpcost 0
 #end
 
@@ -42,14 +14,6 @@
 #end
 
 #selectmonster 4
-#rpcost 0
-#end
-
-#selectmonster 4
-#rpcost 0
-#end
-
-#selectmonster 5
 #rpcost 0
 #end
 
@@ -65,35 +29,7 @@
 #rpcost 0
 #end
 
-#selectmonster 11
-#rpcost 0
-#end
-
-#selectmonster 11
-#rpcost 0
-#end
-
-#selectmonster 11
-#rpcost 0
-#end
-
 #selectmonster 12
-#rpcost 0
-#end
-
-#selectmonster 12
-#rpcost 0
-#end
-
-#selectmonster 12
-#rpcost 0
-#end
-
-#selectmonster 12
-#rpcost 0
-#end
-
-#selectmonster 14
 #rpcost 0
 #end
 
@@ -105,47 +41,11 @@
 #rpcost 0
 #end
 
-#selectmonster 16
-#rpcost 0
-#end
-
-#selectmonster 22
-#rpcost 0
-#end
-
 #selectmonster 22
 #rpcost 0
 #end
 
 #selectmonster 27
-#rpcost 0
-#end
-
-#selectmonster 27
-#rpcost 0
-#end
-
-#selectmonster 27
-#rpcost 0
-#end
-
-#selectmonster 50
-#rpcost 0
-#end
-
-#selectmonster 50
-#rpcost 0
-#end
-
-#selectmonster 50
-#rpcost 0
-#end
-
-#selectmonster 50
-#rpcost 0
-#end
-
-#selectmonster 50
 #rpcost 0
 #end
 
@@ -154,10 +54,6 @@
 #end
 
 #selectmonster 51
-#rpcost 0
-#end
-
-#selectmonster 53
 #rpcost 0
 #end
 
@@ -174,14 +70,6 @@
 #end
 
 #selectmonster 61
-#rpcost 0
-#end
-
-#selectmonster 61
-#rpcost 0
-#end
-
-#selectmonster 62
 #rpcost 0
 #end
 
@@ -261,27 +149,11 @@
 #rpcost 0
 #end
 
-#selectmonster 81
-#rpcost 0
-#end
-
-#selectmonster 82
-#rpcost 0
-#end
-
 #selectmonster 82
 #rpcost 0
 #end
 
 #selectmonster 83
-#rpcost 0
-#end
-
-#selectmonster 83
-#rpcost 0
-#end
-
-#selectmonster 84
 #rpcost 0
 #end
 
@@ -290,10 +162,6 @@
 #end
 
 #selectmonster 90
-#rpcost 0
-#end
-
-#selectmonster 107
 #rpcost 0
 #end
 
@@ -329,14 +197,6 @@
 #rpcost 0
 #end
 
-#selectmonster 130
-#rpcost 0
-#end
-
-#selectmonster 130
-#rpcost 0
-#end
-
 #selectmonster 131
 #rpcost 0
 #end
@@ -357,10 +217,6 @@
 #rpcost 0
 #end
 
-#selectmonster 135
-#rpcost 0
-#end
-
 #selectmonster 139
 #rpcost 0
 #end
@@ -373,14 +229,6 @@
 #rpcost 0
 #end
 
-#selectmonster 142
-#rpcost 0
-#end
-
-#selectmonster 143
-#rpcost 0
-#end
-
 #selectmonster 143
 #rpcost 0
 #end
@@ -389,19 +237,7 @@
 #rpcost 0
 #end
 
-#selectmonster 144
-#rpcost 0
-#end
-
 #selectmonster 145
-#rpcost 0
-#end
-
-#selectmonster 145
-#rpcost 0
-#end
-
-#selectmonster 146
 #rpcost 0
 #end
 
@@ -421,43 +257,11 @@
 #rpcost 0
 #end
 
-#selectmonster 165
-#rpcost 0
-#end
-
-#selectmonster 165
-#rpcost 0
-#end
-
-#selectmonster 166
-#rpcost 0
-#end
-
-#selectmonster 166
-#rpcost 0
-#end
-
 #selectmonster 166
 #rpcost 0
 #end
 
 #selectmonster 167
-#rpcost 0
-#end
-
-#selectmonster 167
-#rpcost 0
-#end
-
-#selectmonster 167
-#rpcost 0
-#end
-
-#selectmonster 168
-#rpcost 0
-#end
-
-#selectmonster 168
 #rpcost 0
 #end
 
@@ -469,27 +273,11 @@
 #rpcost 0
 #end
 
-#selectmonster 171
-#rpcost 0
-#end
-
-#selectmonster 172
-#rpcost 0
-#end
-
 #selectmonster 172
 #rpcost 0
 #end
 
 #selectmonster 173
-#rpcost 0
-#end
-
-#selectmonster 173
-#rpcost 0
-#end
-
-#selectmonster 199
 #rpcost 0
 #end
 
@@ -502,18 +290,6 @@
 #end
 
 #selectmonster 201
-#rpcost 0
-#end
-
-#selectmonster 201
-#rpcost 0
-#end
-
-#selectmonster 201
-#rpcost 0
-#end
-
-#selectmonster 206
 #rpcost 0
 #end
 
@@ -534,22 +310,6 @@
 #end
 
 #selectmonster 213
-#rpcost 0
-#end
-
-#selectmonster 213
-#rpcost 0
-#end
-
-#selectmonster 217
-#rpcost 0
-#end
-
-#selectmonster 217
-#rpcost 0
-#end
-
-#selectmonster 217
 #rpcost 0
 #end
 
@@ -577,35 +337,7 @@
 #rpcost 0
 #end
 
-#selectmonster 227
-#rpcost 0
-#end
-
-#selectmonster 227
-#rpcost 0
-#end
-
-#selectmonster 227
-#rpcost 0
-#end
-
 #selectmonster 228
-#rpcost 0
-#end
-
-#selectmonster 228
-#rpcost 0
-#end
-
-#selectmonster 228
-#rpcost 0
-#end
-
-#selectmonster 228
-#rpcost 0
-#end
-
-#selectmonster 229
 #rpcost 0
 #end
 
@@ -625,18 +357,6 @@
 #rpcost 0
 #end
 
-#selectmonster 234
-#rpcost 0
-#end
-
-#selectmonster 234
-#rpcost 0
-#end
-
-#selectmonster 234
-#rpcost 0
-#end
-
 #selectmonster 235
 #rpcost 0
 #end
@@ -645,31 +365,11 @@
 #rpcost 0
 #end
 
-#selectmonster 239
-#rpcost 0
-#end
-
-#selectmonster 239
-#rpcost 0
-#end
-
-#selectmonster 239
-#rpcost 0
-#end
-
-#selectmonster 243
-#rpcost 0
-#end
-
 #selectmonster 243
 #rpcost 0
 #end
 
 #selectmonster 261
-#rpcost 0
-#end
-
-#selectmonster 262
 #rpcost 0
 #end
 
@@ -689,27 +389,11 @@
 #rpcost 0
 #end
 
-#selectmonster 276
-#rpcost 0
-#end
-
-#selectmonster 277
-#rpcost 0
-#end
-
 #selectmonster 277
 #rpcost 0
 #end
 
 #selectmonster 278
-#rpcost 0
-#end
-
-#selectmonster 278
-#rpcost 0
-#end
-
-#selectmonster 279
 #rpcost 0
 #end
 
@@ -725,18 +409,6 @@
 #rpcost 0
 #end
 
-#selectmonster 300
-#rpcost 0
-#end
-
-#selectmonster 331
-#rpcost 0
-#end
-
-#selectmonster 331
-#rpcost 0
-#end
-
 #selectmonster 331
 #rpcost 0
 #end
@@ -745,31 +417,7 @@
 #rpcost 0
 #end
 
-#selectmonster 335
-#rpcost 0
-#end
-
-#selectmonster 335
-#rpcost 0
-#end
-
 #selectmonster 336
-#rpcost 0
-#end
-
-#selectmonster 336
-#rpcost 0
-#end
-
-#selectmonster 336
-#rpcost 0
-#end
-
-#selectmonster 337
-#rpcost 0
-#end
-
-#selectmonster 337
 #rpcost 0
 #end
 
@@ -801,10 +449,6 @@
 #rpcost 0
 #end
 
-#selectmonster 407
-#rpcost 0
-#end
-
 #selectmonster 414
 #rpcost 0
 #end
@@ -817,27 +461,7 @@
 #rpcost 0
 #end
 
-#selectmonster 419
-#rpcost 0
-#end
-
-#selectmonster 419
-#rpcost 0
-#end
-
 #selectmonster 420
-#rpcost 0
-#end
-
-#selectmonster 420
-#rpcost 0
-#end
-
-#selectmonster 420
-#rpcost 0
-#end
-
-#selectmonster 421
 #rpcost 0
 #end
 
@@ -849,31 +473,7 @@
 #rpcost 0
 #end
 
-#selectmonster 424
-#rpcost 0
-#end
-
 #selectmonster 425
-#rpcost 0
-#end
-
-#selectmonster 425
-#rpcost 0
-#end
-
-#selectmonster 425
-#rpcost 0
-#end
-
-#selectmonster 447
-#rpcost 0
-#end
-
-#selectmonster 447
-#rpcost 0
-#end
-
-#selectmonster 447
 #rpcost 0
 #end
 
@@ -889,14 +489,6 @@
 #rpcost 0
 #end
 
-#selectmonster 463
-#rpcost 0
-#end
-
-#selectmonster 482
-#rpcost 0
-#end
-
 #selectmonster 482
 #rpcost 0
 #end
@@ -906,14 +498,6 @@
 #end
 
 #selectmonster 503
-#rpcost 0
-#end
-
-#selectmonster 504
-#rpcost 0
-#end
-
-#selectmonster 504
 #rpcost 0
 #end
 
@@ -937,19 +521,11 @@
 #rpcost 0
 #end
 
-#selectmonster 545
-#rpcost 0
-#end
-
 #selectmonster 564
 #rpcost 0
 #end
 
 #selectmonster 573
-#rpcost 0
-#end
-
-#selectmonster 577
 #rpcost 0
 #end
 
@@ -1037,18 +613,6 @@
 #rpcost 0
 #end
 
-#selectmonster 708
-#rpcost 0
-#end
-
-#selectmonster 721
-#rpcost 0
-#end
-
-#selectmonster 721
-#rpcost 0
-#end
-
 #selectmonster 721
 #rpcost 0
 #end
@@ -1069,27 +633,7 @@
 #rpcost 0
 #end
 
-#selectmonster 725
-#rpcost 0
-#end
-
 #selectmonster 726
-#rpcost 0
-#end
-
-#selectmonster 726
-#rpcost 0
-#end
-
-#selectmonster 726
-#rpcost 0
-#end
-
-#selectmonster 727
-#rpcost 0
-#end
-
-#selectmonster 727
 #rpcost 0
 #end
 
@@ -1098,10 +642,6 @@
 #end
 
 #selectmonster 738
-#rpcost 0
-#end
-
-#selectmonster 747
 #rpcost 0
 #end
 
@@ -1121,10 +661,6 @@
 #rpcost 0
 #end
 
-#selectmonster 769
-#rpcost 0
-#end
-
 #selectmonster 783
 #rpcost 0
 #end
@@ -1134,26 +670,6 @@
 #end
 
 #selectmonster 787
-#rpcost 0
-#end
-
-#selectmonster 787
-#rpcost 0
-#end
-
-#selectmonster 787
-#rpcost 0
-#end
-
-#selectmonster 787
-#rpcost 0
-#end
-
-#selectmonster 787
-#rpcost 0
-#end
-
-#selectmonster 788
 #rpcost 0
 #end
 
@@ -1177,43 +693,11 @@
 #rpcost 0
 #end
 
-#selectmonster 794
-#rpcost 0
-#end
-
-#selectmonster 794
-#rpcost 0
-#end
-
-#selectmonster 795
-#rpcost 0
-#end
-
-#selectmonster 795
-#rpcost 0
-#end
-
 #selectmonster 795
 #rpcost 0
 #end
 
 #selectmonster 796
-#rpcost 0
-#end
-
-#selectmonster 796
-#rpcost 0
-#end
-
-#selectmonster 796
-#rpcost 0
-#end
-
-#selectmonster 797
-#rpcost 0
-#end
-
-#selectmonster 797
 #rpcost 0
 #end
 
@@ -1253,14 +737,6 @@
 #rpcost 0
 #end
 
-#selectmonster 840
-#rpcost 0
-#end
-
-#selectmonster 841
-#rpcost 0
-#end
-
 #selectmonster 841
 #rpcost 0
 #end
@@ -1269,27 +745,7 @@
 #rpcost 0
 #end
 
-#selectmonster 842
-#rpcost 0
-#end
-
 #selectmonster 845
-#rpcost 0
-#end
-
-#selectmonster 845
-#rpcost 0
-#end
-
-#selectmonster 845
-#rpcost 0
-#end
-
-#selectmonster 849
-#rpcost 0
-#end
-
-#selectmonster 849
 #rpcost 0
 #end
 
@@ -1353,27 +809,11 @@
 #rpcost 0
 #end
 
-#selectmonster 928
-#rpcost 0
-#end
-
-#selectmonster 929
-#rpcost 0
-#end
-
 #selectmonster 929
 #rpcost 0
 #end
 
 #selectmonster 938
-#rpcost 0
-#end
-
-#selectmonster 938
-#rpcost 0
-#end
-
-#selectmonster 939
 #rpcost 0
 #end
 
@@ -1469,14 +909,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1056
-#rpcost 0
-#end
-
-#selectmonster 1056
-#rpcost 0
-#end
-
 #selectmonster 1057
 #rpcost 0
 #end
@@ -1486,10 +918,6 @@
 #end
 
 #selectmonster 1060
-#rpcost 0
-#end
-
-#selectmonster 1065
 #rpcost 0
 #end
 
@@ -1569,59 +997,11 @@
 #rpcost 0
 #end
 
-#selectmonster 1118
-#rpcost 0
-#end
-
-#selectmonster 1118
-#rpcost 0
-#end
-
-#selectmonster 1118
-#rpcost 0
-#end
-
-#selectmonster 1120
-#rpcost 0
-#end
-
-#selectmonster 1120
-#rpcost 0
-#end
-
-#selectmonster 1120
-#rpcost 0
-#end
-
 #selectmonster 1120
 #rpcost 0
 #end
 
 #selectmonster 1121
-#rpcost 0
-#end
-
-#selectmonster 1121
-#rpcost 0
-#end
-
-#selectmonster 1121
-#rpcost 0
-#end
-
-#selectmonster 1121
-#rpcost 0
-#end
-
-#selectmonster 1122
-#rpcost 0
-#end
-
-#selectmonster 1122
-#rpcost 0
-#end
-
-#selectmonster 1122
 #rpcost 0
 #end
 
@@ -1633,19 +1013,7 @@
 #rpcost 0
 #end
 
-#selectmonster 1123
-#rpcost 0
-#end
-
 #selectmonster 1124
-#rpcost 0
-#end
-
-#selectmonster 1124
-#rpcost 0
-#end
-
-#selectmonster 1125
 #rpcost 0
 #end
 
@@ -1657,22 +1025,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1126
-#rpcost 0
-#end
-
-#selectmonster 1130
-#rpcost 0
-#end
-
-#selectmonster 1130
-#rpcost 0
-#end
-
-#selectmonster 1130
-#rpcost 0
-#end
-
 #selectmonster 1130
 #rpcost 0
 #end
@@ -1681,19 +1033,7 @@
 #rpcost 0
 #end
 
-#selectmonster 1131
-#rpcost 0
-#end
-
 #selectmonster 1132
-#rpcost 0
-#end
-
-#selectmonster 1132
-#rpcost 0
-#end
-
-#selectmonster 1133
 #rpcost 0
 #end
 
@@ -1710,10 +1050,6 @@
 #end
 
 #selectmonster 1142
-#rpcost 0
-#end
-
-#selectmonster 1147
 #rpcost 0
 #end
 
@@ -1769,14 +1105,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1167
-#rpcost 0
-#end
-
-#selectmonster 1168
-#rpcost 0
-#end
-
 #selectmonster 1168
 #rpcost 0
 #end
@@ -1802,10 +1130,6 @@
 #end
 
 #selectmonster 1184
-#rpcost 0
-#end
-
-#selectmonster 1185
 #rpcost 0
 #end
 
@@ -1929,10 +1253,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1292
-#rpcost 0
-#end
-
 #selectmonster 1302
 #rpcost 0
 #end
@@ -1966,14 +1286,6 @@
 #end
 
 #selectmonster 1311
-#rpcost 0
-#end
-
-#selectmonster 1311
-#rpcost 0
-#end
-
-#selectmonster 1312
 #rpcost 0
 #end
 
@@ -2013,10 +1325,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1351
-#rpcost 0
-#end
-
 #selectmonster 1352
 #rpcost 0
 #end
@@ -2026,14 +1334,6 @@
 #end
 
 #selectmonster 1354
-#rpcost 0
-#end
-
-#selectmonster 1354
-#rpcost 0
-#end
-
-#selectmonster 1355
 #rpcost 0
 #end
 
@@ -2061,19 +1361,7 @@
 #rpcost 0
 #end
 
-#selectmonster 1393
-#rpcost 0
-#end
-
 #selectmonster 1394
-#rpcost 0
-#end
-
-#selectmonster 1394
-#rpcost 0
-#end
-
-#selectmonster 1395
 #rpcost 0
 #end
 
@@ -2105,10 +1393,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1408
-#rpcost 0
-#end
-
 #selectmonster 1410
 #rpcost 0
 #end
@@ -2122,10 +1406,6 @@
 #end
 
 #selectmonster 1437
-#rpcost 0
-#end
-
-#selectmonster 1447
 #rpcost 0
 #end
 
@@ -2165,10 +1445,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1465
-#rpcost 0
-#end
-
 #selectmonster 1469
 #rpcost 0
 #end
@@ -2178,10 +1454,6 @@
 #end
 
 #selectmonster 1488
-#rpcost 0
-#end
-
-#selectmonster 1489
 #rpcost 0
 #end
 
@@ -2201,27 +1473,11 @@
 #rpcost 0
 #end
 
-#selectmonster 1504
-#rpcost 0
-#end
-
-#selectmonster 1508
-#rpcost 0
-#end
-
 #selectmonster 1508
 #rpcost 0
 #end
 
 #selectmonster 1509
-#rpcost 0
-#end
-
-#selectmonster 1509
-#rpcost 0
-#end
-
-#selectmonster 1510
 #rpcost 0
 #end
 
@@ -2237,22 +1493,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1515
-#rpcost 0
-#end
-
-#selectmonster 1515
-#rpcost 0
-#end
-
-#selectmonster 1517
-#rpcost 0
-#end
-
-#selectmonster 1517
-#rpcost 0
-#end
-
 #selectmonster 1517
 #rpcost 0
 #end
@@ -2265,35 +1505,11 @@
 #rpcost 0
 #end
 
-#selectmonster 1524
-#rpcost 0
-#end
-
-#selectmonster 1524
-#rpcost 0
-#end
-
-#selectmonster 1526
-#rpcost 0
-#end
-
-#selectmonster 1526
-#rpcost 0
-#end
-
 #selectmonster 1526
 #rpcost 0
 #end
 
 #selectmonster 1532
-#rpcost 0
-#end
-
-#selectmonster 1532
-#rpcost 0
-#end
-
-#selectmonster 1533
 #rpcost 0
 #end
 
@@ -2313,27 +1529,11 @@
 #rpcost 0
 #end
 
-#selectmonster 1545
-#rpcost 0
-#end
-
-#selectmonster 1546
-#rpcost 0
-#end
-
 #selectmonster 1546
 #rpcost 0
 #end
 
 #selectmonster 1547
-#rpcost 0
-#end
-
-#selectmonster 1547
-#rpcost 0
-#end
-
-#selectmonster 1548
 #rpcost 0
 #end
 
@@ -2382,14 +1582,6 @@
 #end
 
 #selectmonster 1617
-#rpcost 0
-#end
-
-#selectmonster 1619
-#rpcost 0
-#end
-
-#selectmonster 1619
 #rpcost 0
 #end
 
@@ -2473,10 +1665,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1679
-#rpcost 0
-#end
-
 #selectmonster 1681
 #rpcost 0
 #end
@@ -2518,10 +1706,6 @@
 #end
 
 #selectmonster 1703
-#rpcost 0
-#end
-
-#selectmonster 1704
 #rpcost 0
 #end
 
@@ -2653,10 +1837,6 @@
 #rpcost 0
 #end
 
-#selectmonster 1840
-#rpcost 0
-#end
-
 #selectmonster 1850
 #rpcost 0
 #end
@@ -2669,19 +1849,7 @@
 #rpcost 0
 #end
 
-#selectmonster 1862
-#rpcost 0
-#end
-
 #selectmonster 1863
-#rpcost 0
-#end
-
-#selectmonster 1863
-#rpcost 0
-#end
-
-#selectmonster 1864
 #rpcost 0
 #end
 
@@ -2721,19 +1889,11 @@
 #rpcost 0
 #end
 
-#selectmonster 1901
-#rpcost 0
-#end
-
 #selectmonster 1902
 #rpcost 0
 #end
 
 #selectmonster 1903
-#rpcost 0
-#end
-
-#selectmonster 1904
 #rpcost 0
 #end
 
@@ -2945,19 +2105,7 @@
 #rpcost 0
 #end
 
-#selectmonster 2126
-#rpcost 0
-#end
-
 #selectmonster 2127
-#rpcost 0
-#end
-
-#selectmonster 2127
-#rpcost 0
-#end
-
-#selectmonster 2129
 #rpcost 0
 #end
 
@@ -2966,10 +2114,6 @@
 #end
 
 #selectmonster 2148
-#rpcost 0
-#end
-
-#selectmonster 2152
 #rpcost 0
 #end
 
@@ -2986,22 +2130,6 @@
 #end
 
 #selectmonster 2156
-#rpcost 0
-#end
-
-#selectmonster 2156
-#rpcost 0
-#end
-
-#selectmonster 2156
-#rpcost 0
-#end
-
-#selectmonster 2157
-#rpcost 0
-#end
-
-#selectmonster 2157
 #rpcost 0
 #end
 
@@ -3189,22 +2317,6 @@
 #rpcost 0
 #end
 
-#selectmonster 2376
-#rpcost 0
-#end
-
-#selectmonster 2376
-#rpcost 0
-#end
-
-#selectmonster 2378
-#rpcost 0
-#end
-
-#selectmonster 2378
-#rpcost 0
-#end
-
 #selectmonster 2378
 #rpcost 0
 #end
@@ -3242,14 +2354,6 @@
 #end
 
 #selectmonster 2391
-#rpcost 0
-#end
-
-#selectmonster 2401
-#rpcost 0
-#end
-
-#selectmonster 2401
 #rpcost 0
 #end
 
@@ -3334,10 +2438,6 @@
 #end
 
 #selectmonster 2559
-#rpcost 0
-#end
-
-#selectmonster 2564
 #rpcost 0
 #end
 
@@ -3621,14 +2721,6 @@
 #rpcost 0
 #end
 
-#selectmonster 2839
-#rpcost 0
-#end
-
-#selectmonster 2839
-#rpcost 0
-#end
-
 #selectmonster 2860
 #rpcost 0
 #end
@@ -3737,10 +2829,6 @@
 #rpcost 0
 #end
 
-#selectmonster 2989
-#rpcost 0
-#end
-
 #selectmonster 2990
 #rpcost 0
 #end
@@ -3826,10 +2914,6 @@
 #end
 
 #selectmonster 3132
-#rpcost 0
-#end
-
-#selectmonster 3133
 #rpcost 0
 #end
 
@@ -3930,14 +3014,6 @@
 #end
 
 #selectmonster 3332
-#rpcost 0
-#end
-
-#selectmonster 3332
-#rpcost 0
-#end
-
-#selectmonster 3333
 #rpcost 0
 #end
 
@@ -4042,14 +3118,6 @@
 #end
 
 #selectmonster 3453
-#rpcost 0
-#end
-
-#selectmonster 3453
-#rpcost 0
-#end
-
-#selectmonster 3454
 #rpcost 0
 #end
 

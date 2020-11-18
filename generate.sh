@@ -20,7 +20,7 @@ $(cut -d'	' -f81 $MSITEPATH | grep -oE '[0-9]+')
 $(cut -d'	' -f82 $MSITEPATH | grep -oE '[0-9]+')
 $(cut -d'	' -f83 $MSITEPATH | grep -oE '[0-9]+')"
 
-UNITIDS="$(echo "$UNITIDS" | sort -n)"
+UNITIDS="$(echo "$UNITIDS" | sort -n | uniq)"
 
 echo "#modname \"Fuck RP\"
 #version $(git rev-parse --short HEAD)-$(git -C "$1" rev-parse --short HEAD)" > $FILENAME
