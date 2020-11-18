@@ -22,7 +22,7 @@ Submodule 'dom5inspector' (https://github.com/larzm42/dom5inspector) registered 
 Cloning into '/home/matthew/git/fuckrp/dom5inspector'...
 Submodule path 'dom5inspector': checked out 'b2b51d727ce2fd74969b3d6571c8fa2cb0cee538'
 
-> ./generate.sh ./dom5inspector/ > fuckrp.dm
+> ./generate.sh ./dom5inspector/
 ```
 
-After doing the above you should have a file called fuckrp.dm, you should know what to do with that.
+After doing the above you should have a file called `fuckrp-{TAG}.dm`, you should know what to do with that.
