@@ -1,7 +1,23 @@
 #!/bin/bash
 
 PATHS=$(echo "$1/gamedata/*_troop_types_by_nation.csv")
-UNITIDS=$(echo "$(cat $PATHS)" | sed -r 's/([0-9]*).*/\1/g' | sort)
+UNITIDS=$(echo "$(cat $PATHS)" | sed -r 's/([0-9]*).*/\1/g')
+
+MSITEPATH="$1/gamedata/MagicSites.csv"
+
+UNITIDS="$UNITIDS
+$(cut -d'	' -f44 $MSITEPATH | grep -oE '[0-9]+')
+$(cut -d'	' -f45 $MSITEPATH | grep -oE '[0-9]+')
+$(cut -d'	' -f46 $MSITEPATH | grep -oE '[0-9]+')
+$(cut -d'	' -f47 $MSITEPATH | grep -oE '[0-9]+')
+$(cut -d'	' -f48 $MSITEPATH | grep -oE '[0-9]+')
+$(cut -d'	' -f79 $MSITEPATH | grep -oE '[0-9]+')
+$(cut -d'	' -f80 $MSITEPATH | grep -oE '[0-9]+')
+$(cut -d'	' -f81 $MSITEPATH | grep -oE '[0-9]+')
+$(cut -d'	' -f82 $MSITEPATH | grep -oE '[0-9]+')
+$(cut -d'	' -f83 $MSITEPATH | grep -oE '[0-9]+')"
+
+UNITIDS="$(echo "$UNITIDS" | sort -n)"
 
 echo "#modname \"Fuck RP\"
 #version $(git -C "$1" rev-parse HEAD)"
