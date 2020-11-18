@@ -1,7 +1,7 @@
 #!/bin/bash
 
 
-VERSION="$(git rev-parse --short HEAD).$(git -C "$1" rev-parse --short HEAD)"
+VERSION="$(git describe)"
 FILENAME="./fuckrp-$VERSION.dm"
 PATHS=$(echo "$1/gamedata/*_troop_types_by_nation.csv") 
 UNITIDS=$(echo "$(cat $PATHS)" | sed -r 's/([0-9]*).*/\1/g')
@@ -23,7 +23,7 @@ $(cut -d'	' -f83 $MSITEPATH | grep -oE '[0-9]+')"
 UNITIDS="$(echo "$UNITIDS" | sort -n | uniq)"
 
 echo "#modname \"Fuck RP\"
-#version $(git rev-parse --short HEAD)-$(git -C "$1" rev-parse --short HEAD)" > $FILENAME
+#version $VERSION" > $FILENAME
 while IFS= read -r line; do
 	if [ "${line}" ]; then
 		echo "
