@@ -20,7 +20,7 @@ $(cut -d'	' -f83 $MSITEPATH | grep -oE '[0-9]+')"
 UNITIDS="$(echo "$UNITIDS" | sort -n)"
 
 echo "#modname \"Fuck RP\"
-#version $(git -C "$1" rev-parse HEAD)"
+#version $(git rev-parse HEAD)-$(git -C "$1" rev-parse HEAD)"
 while IFS= read -r line; do
 	if [ "${line}" ]; then
 		echo "
